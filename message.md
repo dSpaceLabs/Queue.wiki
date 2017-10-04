@@ -40,3 +40,13 @@ $hasAttribute = $message->hasAttribute('key');
 
 // NOTE: Some queues add attributes when returning the message.
 ```
+
+## API
+
+### getBody()
+### setBody($body)
+### getAttributes()
+### setAttributes($attributes)
+### addAttribute($attribute, $value)
+### getAttribute($attribute)
+### hasAttribute($attribute)
