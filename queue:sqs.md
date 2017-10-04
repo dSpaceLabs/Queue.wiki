@@ -1,6 +1,8 @@
 AWS SQS Queue
 =============
 
+The `SqsQueue` allows you to use [AWS SQS](https://aws.amazon.com/sqs/). It supports both Standard and FIFO queues.
+
 You MUST install the AWS PHP SDK in order to use this queue.
 
 ```bash
@@ -23,7 +25,13 @@ $client = new SqsClient([
     'credentials' => $credentials,
 ]);
 
-$queue  = new SqsQueue($client, $queueUrl, $name);
+/**
+ * $client = The SqsClient from the AWS SDK
+ * $queueUrl = The SQS Queue URL provided by AWS, just view the Queue details in AWS
+ * $name = The name you want to give your queue. This should be unique within your App
+ *         and is not related to anything AWS
+ */
+$queue = new SqsQueue($client, $queueUrl, $name);
 ```
 
 ## FIFO Queues
