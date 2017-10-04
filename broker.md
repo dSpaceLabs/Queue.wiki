@@ -25,3 +25,8 @@ $broker->get('queue.name')->publish($message);
 // Publish a message to the "other" queue
 $broker->get('other')->publish($anotherMessage);
 ```
+
+## API
+
+### get($name)
+### addQueue(QueueInterface $queue)
