@@ -25,3 +25,13 @@ $client = new SqsClient([
 
 $queue  = new SqsQueue($client, $queueUrl, $name);
 ```
+
+## FIFO Queues
+
+In order to use FIFO Queues you need to add some message attributes like this
+
+```php
+$message->addAttribute('MessageGroupId', $messageGroupId);
+$message->addAttribute('MessageDeduplicationId', $messageDepulicationId);
+$queue->publish($message);
+```
