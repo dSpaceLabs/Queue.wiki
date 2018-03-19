@@ -10,7 +10,7 @@ These Queues all share a common interface and thus can easily be swapped out for
 ## Installation
 
 ```bash
-composer install dspacelabs/queue
+composer require dspacelabs/queue
 ```
 
 
